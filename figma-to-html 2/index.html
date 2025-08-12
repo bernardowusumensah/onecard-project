@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ONECard – Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./images/v46_728.png" />
+  <link href="./css/main.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="search-row">
+        <button class="icon-button back-button" aria-label="Back to Home" onclick="window.location.assign('../index.html')">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="#0F2D69">
+            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+          </svg>
+        </button>
+        <div class="search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0F2D69" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input type="text" placeholder="Search" aria-label="Search" />
+        </div>
+        <button class="icon-button" aria-label="Filter">
+          <img src="./images/Frame.png" alt="Filter" />
+        </button>
+      </div>
+      <div class="chips">
+        <button class="chip">My Events</button>
+        <button class="chip">On-Campus Events</button>
+        <button class="chip">Virtual Events</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="events-section">
+        <h2>My Events</h2>
+        <div class="card-list">
+          <div class="event-items">
+            <article class="event-item">
+              <img src="images/Group 10.png" alt="Group Work event" />
+              <h3>Group Work: ...</h3>
+              <p>Date: Jul 22, 2025</p>
+              <p>Time: 3:00 PM</p>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 11.png" alt="Present Like ..." />
+              <h3>Present Like ...</h3>
+              <p>Date: Jul 23, 2025</p>
+              <p>Time: 2:00 PM</p>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 12.png" alt="Should I Write ..." />
+              <h3>Should I Write ...</h3>
+              <p>Date: Jul 28, 2025</p>
+              <p>Time: 3:00 PM</p>
+            </article>
+          </div>
+          <a href="#" class="btn-more">More</a>
+        </div>
+      </section>
+
+      <section class="events-section">
+        <h2>On-Campus Events</h2>
+        <div class="card-list">
+          <div class="event-items">
+            <article class="event-item">
+              <img src="images/Group 10 (1).png" alt="Humber Unlocked" />
+              <h3>Humber Unlocked</h3>
+              <p>Date: Jul 22, 2025</p>
+              <p>Time: 12:00 PM</p>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 11 (1).png" alt="Tips for Multi..." />
+              <h3>Tips for Multi...</h3>
+              <p>Date: Jul 23, 2025</p>
+              <p>Time: 2:00 PM</p>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 12 (1).png" alt="Job Searching" />
+              <h3>Job Searching</h3>
+              <p>Date: Aug 14, 2025</p>
+              <p>Time: 11:00 AM</p>
+            </article>
+          </div>
+          <a href="#" class="btn-more">More</a>
+        </div>
+      </section>
+
+      <section class="events-section">
+        <h2>Virtual Events</h2>
+        <div class="card-list">
+          <div class="event-items">
+            <article class="event-item">
+              <img src="images/Group 10 (2).png" alt="Getting Yourself..." />
+              <h3>Getting Yours...</h3>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 11.png" alt="VR Experience" />
+              <h3>VR Experienc...</h3>
+            </article>
+            <article class="event-item">
+              <img src="images/Group 12 (2).png" alt="Workshop" />
+              <h3>Workshop</h3>
+            </article>
+          </div>
+          <a href="#" class="btn-more">More</a>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <a href="#" class="nav-item active">
+        <img src="images/Frame%20(1).png" alt="Events" />
+        <span>Events</span>
+      </a>
+      <a href="#" class="nav-item">
+        <img src="images/Frame%20(2).png" alt="Resources" />
+        <span>Resources</span>
+      </a>
+      <a href="../index.html" class="center-avatar onecard-link" aria-label="Back to ONECard Home">
+        <img src="images/Frame 13.png" alt="onecard" />
+        <span>ONECard</span>
+      </a>
+      <a href="#" class="nav-item">
+        <img src="images/Frame%20(3).png" alt="Access" />
+        <span>Access</span>
+      </a>
+      <a href="#" class="nav-item">
+        <img src="images/Frame%20(4).png" alt="More" />
+        <span>More</span>
+      </a>
+    </nav>
+  </div>
+  <script>
+    // Fade navigate when tapping ONECard (navigate back to home)
+    const fadeNavigate = (url) => {
+      document.body.classList.add('fade-out');
+      setTimeout(() => { window.location.assign(url); }, 180);
+    };
+    document.querySelector('.onecard-link')?.addEventListener('click', function(e){
+      e.preventDefault();
+      fadeNavigate('../index.html');
+    });
+  </script>
+</body>
+</html>

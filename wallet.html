@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wallet – Balance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="./css/clean.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <button class="back-btn" aria-label="Go back" onclick="history.back()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <h1>Balance</h1>
+      </header>
+
+      <main class="content">
+        <section class="balance-card" aria-labelledby="balance-heading">
+          <div class="big-balance-card" role="status" aria-live="polite">
+            <div id="balance-heading" class="label">Total Balance</div>
+            <div class="amount">$24.00</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Transactions</h2>
+          <div class="transactions" aria-label="Recent transactions">
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-18 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.12</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-18 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.06</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.04</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.10</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.08</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.14</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.02</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+            <div class="tx-item">
+              <div class="tx-main">
+                <div class="tx-title">Pharos Print/Copy Account</div>
+                <div class="tx-sub">2025-07-13 02:30 PM</div>
+              </div>
+              <div class="tx-meta">
+                <div class="tx-amount">$0.06</div>
+                <div class="tx-type">Charge</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a href="./index.html" class="nav-item active" aria-current="page" aria-label="Events">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </span>
+          <span>Events</span>
+        </a>
+        <a href="#" class="nav-item" aria-label="Resources">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M4 4v16"/><path d="M8 4h12v13H8z"/></svg>
+          </span>
+          <span>Resources</span>
+        </a>
+        <div class="nav-fab" aria-hidden="true">
+          <div class="avatar"></div>
+          <span class="visually-hidden">Profile</span>
+        </div>
+        <a href="./wallet.html" class="nav-item" aria-label="ONECard">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg>
+          </span>
+          <span>ONECard</span>
+        </a>
+        <a href="#access" class="nav-item" aria-label="Access">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15A1.65 1.65 0 0 0 21 13.35 8 8 0 0 0 13.35 5 1.65 1.65 0 0 0 12 3.6 1.65 1.65 0 0 0 10.65 5 8 8 0 0 0 3 13.35 1.65 1.65 0 0 0 4.6 15"/></svg>
+          </span>
+          <span>Access</span>
+        </a>
+        <a href="#" class="nav-item" aria-label="More">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+          </span>
+          <span>More</span>
+        </a>
+      </nav>
+    </div>
+    <script></script>
+  </body>
+  </html>
+
+
